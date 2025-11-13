@@ -7,10 +7,10 @@ name: Node.js CI
 on:
   push:
     # Triggers the workflow when a push occurs to the main branch
-    branches: [ main ]
+    branches: [ first ]
   pull_request:
     # Triggers the workflow when a pull request is opened/updated against the main branch
-    branches: [ main ]
+    branches: [ first ]
 
 jobs:
   # The primary job to build the project and run tests
