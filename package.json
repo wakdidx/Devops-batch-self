@@ -1,0 +1,13 @@
+{
+  "name": "ci-calculator-lab",
+  "version": "1.0.0",
+  "description": "A simple Node.js calculator project for the TechyCamp CI lab.",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
